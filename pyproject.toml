@@ -31,6 +31,7 @@ dependencies = [
     "seaborn>=0.13.2",
     "statsmodels>=0.15.0",
     "sympy>=1.14.0",
+    "tensorflow>=2.22.0rc1",
     "xgboost>=3.4.1",
 ]
 
