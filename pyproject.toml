@@ -21,6 +21,7 @@ dependencies = [
     "optuna>=4.9.0",
     "pandas>=3.0.5",
     "pingouin>=0.6.1",
+    "playground-data>=1.2.0",
     "plotly>=7.0.0",
     "polar>=0.0.127",
     "polars>=1.44.1",

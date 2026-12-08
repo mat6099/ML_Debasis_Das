@@ -1567,6 +1567,7 @@ dependencies = [
     { name = "optuna" },
     { name = "pandas" },
     { name = "pingouin" },
+    { name = "playground-data" },
     { name = "plotly" },
     { name = "polar" },
     { name = "polars" },
@@ -1604,6 +1605,7 @@ requires-dist = [
     { name = "optuna", specifier = ">=4.9.0" },
     { name = "pandas", specifier = ">=3.0.5" },
     { name = "pingouin", specifier = ">=0.6.1" },
+    { name = "playground-data", specifier = ">=1.2.0" },
     { name = "plotly", specifier = ">=7.0.0" },
     { name = "polar", specifier = ">=0.0.127" },
     { name = "polars", specifier = ">=1.44.1" },
@@ -2408,6 +2410,19 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/d7/9a/8475be631fb33ca1466915e70fd594c42a4e84b512db650eaa14f90fe75d/platformdirs-4.14.5.tar.gz", hash = "sha256:32e9921db7385aa8169bee4fe9501923e5715ba9fb7ea3b9c69b0d8e0639f7a1", size = 71464, upload-time = "2026-11-04T16:54:50.358Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/7c/ae/ecbbbfd0e4343a6a521d49b3c8656fb4643dee2a4f6eaf941cf3280391a8/platformdirs-4.14.5-py3-none-any.whl", hash = "sha256:8e778c6fa421516f4d3369449f8df3b0e1b72c0e0005fe88e3ec772d0a14e750", size = 35402, upload-time = "2026-11-04T16:54:48.875Z" },
+]
+
+[[package]]
+name = "playground-data"
+version = "1.2.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "matplotlib" },
+    { name = "numpy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/aa/c0/42aa747b1780dac808f95ae437f7f367b145640f1eefbed5cc1aa317f680/playground_data-1.2.0.tar.gz", hash = "sha256:623dd288615093f1bdaaa66231455094be263501a4eefa812a0548b8cc9d354c", size = 21686, upload-time = "2026-10-10T06:32:21.782Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/bd/58/ebce4782a976097f8b3d08ded4f5c9e2ad7d6c295ef42cc467cb552fbca8/playground_data-1.2.0-py3-none-any.whl", hash = "sha256:25e39654cf348d5f62301b4198d5d0353f2dfbf3be4b2873f10423b4540bcf9b", size = 20910, upload-time = "2026-10-10T06:32:20.342Z" },
 ]
 
 [[package]]
